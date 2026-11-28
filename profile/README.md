@@ -37,6 +37,8 @@ Follow the [documentation](https://sproutsite.dev/documentation/) for setup, con
 |---|---|
 | [sproutsite](https://github.com/sproutsite/sproutsite) | Core framework, content management, and themes |
 | [create-sproutsite](https://github.com/sproutsite/create-sproutsite) | Project generator for new Sproutsite websites |
+| [sproutsite-mcp](https://github.com/sproutsite/sproutsite-mcp) | Read-only MCP server that gives coding agents access to Sproutsite documentation and component examples |
+| [sproutsite-api](https://github.com/sproutsite/sproutsite-api) | Docker-ready PHP service for testing contact forms on static Sproutsite websites |
 
 More tools and integrations are planned as the ecosystem grows.
 
