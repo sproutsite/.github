@@ -47,7 +47,7 @@ Then follow the [documentation](https://sproutsite.dev/documentation/) and [conn
 Feedback, bug reports, and pull requests are welcome.
 
 - [Contributing guide](https://sproutsite.dev/documentation/getting-started/contributing/)
-- [Report a bug or ask a question](https://github.com/sproutsite/sproutsite/issues)
-- [Discussions](https://github.com/sproutsite/sproutsite/discussions)
+- [Ask a question](https://github.com/sproutsite/sproutsite/discussions/categories/q-a) or [suggest an idea](https://github.com/sproutsite/sproutsite/discussions/categories/ideas)
+- [Report a bug](https://github.com/sproutsite/sproutsite/issues/new/choose)
 
 **License:** [Apache License 2.0](https://github.com/sproutsite/sproutsite/blob/main/LICENSE)

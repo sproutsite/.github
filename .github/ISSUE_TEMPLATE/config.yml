@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+    - name: Ask a question
+      url: https://github.com/sproutsite/sproutsite/discussions/categories/q-a
+      about: Questions about setting up or maintaining a Sproutsite website.
+    - name: Suggest an idea
+      url: https://github.com/sproutsite/sproutsite/discussions/categories/ideas
+      about: New features and improvements start as a discussion.
+    - name: Report a security vulnerability
+      url: https://github.com/sproutsite/.github/blob/main/SECURITY.md
+      about: Please do not open a public issue for security problems.

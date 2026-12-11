@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+    - type: textarea
+      id: problem
+      attributes:
+          label: What happened?
+          description: Describe the problem and include the full error message, if there is one.
+      validations:
+          required: true
+    - type: textarea
+      id: steps
+      attributes:
+          label: Steps to reproduce
+          description: The commands you ran or the files you changed. A minimal example helps most.
+          placeholder: |
+              1. npm create sproutsite@latest my-website
+              2. …
+      validations:
+          required: true
+    - type: textarea
+      id: expected
+      attributes:
+          label: What did you expect?
+      validations:
+          required: true
+    - type: input
+      id: version
+      attributes:
+          label: Version
+          description: For example the `sproutsite` version from `npm ls sproutsite`.
+      validations:
+          required: true
+    - type: input
+      id: environment
+      attributes:
+          label: Node.js version and operating system
+          placeholder: Node.js 24.11, macOS 15
+    - type: input
+      id: agent
+      attributes:
+          label: Coding agent, if one was involved
+          placeholder: Claude Code, Codex, …

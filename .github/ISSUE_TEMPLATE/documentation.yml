@@ -1,0 +1,22 @@
+name: Documentation
+description: Something in the documentation is wrong, unclear or missing.
+labels: [documentation]
+body:
+    - type: input
+      id: page
+      attributes:
+          label: Page
+          description: The URL of the page on sproutsite.dev, or the file in the repository.
+      validations:
+          required: true
+    - type: textarea
+      id: problem
+      attributes:
+          label: What is wrong, unclear or missing?
+      validations:
+          required: true
+    - type: textarea
+      id: suggestion
+      attributes:
+          label: Suggestion
+          description: Optional. How should it read instead?

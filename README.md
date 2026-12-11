@@ -1,15 +1,11 @@
-# Sproutsite GitHub Organization
+# Sproutsite GitHub organization
 
-This repository manages the public GitHub organization profile and shared community resources for the [Sproutsite](https://github.com/sproutsite) open-source ecosystem.
+Organization profile and default community files for the [Sproutsite](https://sproutsite.dev/) repositories.
 
-## Organization Profile
+- [`profile/README.md`](profile/README.md): the overview on [github.com/sproutsite](https://github.com/sproutsite)
+- [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/): issue forms for bugs and documentation
+- [`SECURITY.md`](SECURITY.md) and [`SUPPORT.md`](SUPPORT.md): how to report vulnerabilities and get help
 
-The public organization overview is maintained in [`profile/README.md`](profile/README.md).
+GitHub uses these files for every repository of the organization that has none of its own.
 
-## About Sproutsite
-
-Sproutsite is an open-source, agent-first Static CMS powered by Astro, TypeScript, and Markdown.
-
-- **Website:** [sproutsite.dev](https://sproutsite.dev/)
-- **Documentation:** [sproutsite.dev/documentation](https://sproutsite.dev/documentation/)
-- **Core Repository:** [sproutsite/sproutsite](https://github.com/sproutsite/sproutsite)
+**License:** [Apache License 2.0](LICENSE)
