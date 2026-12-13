@@ -1,10 +1,10 @@
 # Sproutsite
 
-[![sproutsite on npm](https://img.shields.io/npm/v/sproutsite?label=sproutsite&logo=npm&color=0875C9)](https://www.npmjs.com/package/sproutsite)
-[![create-sproutsite on npm](https://img.shields.io/npm/v/create-sproutsite?label=create-sproutsite&logo=npm&color=0875C9)](https://www.npmjs.com/package/create-sproutsite)
-[![License](https://img.shields.io/github/license/sproutsite/sproutsite?label=license&color=0875C9)](https://github.com/sproutsite/sproutsite/blob/main/LICENSE)
-[![Website](https://img.shields.io/badge/website-sproutsite.dev-0875C9)](https://sproutsite.dev/)
-[![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0875C9)](https://sproutsite.dev/documentation/)
+[![sproutsite on npm](https://img.shields.io/npm/v/sproutsite?label=sproutsite&logo=npm&color=blue)](https://www.npmjs.com/package/sproutsite)
+[![create-sproutsite on npm](https://img.shields.io/npm/v/create-sproutsite?label=create-sproutsite&logo=npm&color=blue)](https://www.npmjs.com/package/create-sproutsite)
+[![License](https://img.shields.io/github/license/sproutsite/sproutsite?label=license&color=yellow)](https://github.com/sproutsite/sproutsite/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/website-sproutsite.dev-0F9D8C)](https://sproutsite.dev/)
+[![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0B1F3A)](https://sproutsite.dev/documentation/)
 
 **The Agent-first Static CMS**
 
