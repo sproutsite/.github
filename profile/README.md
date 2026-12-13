@@ -1,5 +1,11 @@
 # Sproutsite
 
+[![sproutsite on npm](https://img.shields.io/npm/v/sproutsite?label=sproutsite&logo=npm&color=0875C9)](https://www.npmjs.com/package/sproutsite)
+[![create-sproutsite on npm](https://img.shields.io/npm/v/create-sproutsite?label=create-sproutsite&logo=npm&color=0875C9)](https://www.npmjs.com/package/create-sproutsite)
+[![License](https://img.shields.io/github/license/sproutsite/sproutsite?label=license&color=0875C9)](https://github.com/sproutsite/sproutsite/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/website-sproutsite.dev-0875C9)](https://sproutsite.dev/)
+[![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0875C9)](https://sproutsite.dev/documentation/)
+
 **The Agent-first Static CMS**
 
 Build and maintain static websites with coding agents such as Codex and Claude Code.
@@ -41,6 +47,7 @@ Then follow the [documentation](https://sproutsite.dev/documentation/) and [conn
 | [create-sproutsite](https://github.com/sproutsite/create-sproutsite) | Create Sproutsite: sets up a new website with `npm create sproutsite@latest` |
 | [sproutsite-mcp](https://github.com/sproutsite/sproutsite-mcp) | Read-only MCP server that gives coding agents the Sproutsite documentation and component examples |
 | [sproutsite-api](https://github.com/sproutsite/sproutsite-api) | PHP form backend for sproutsite.dev: contact email over SMTP and test endpoints for the Forms Showcase |
+| [demos](https://github.com/sproutsite/demos) | Theme demos: one website built with the Default, Minimal and Immersive themes, live at [demo-default](https://demo-default.sproutsite.dev/), [demo-minimal](https://demo-minimal.sproutsite.dev/) and [demo-immersive](https://demo-immersive.sproutsite.dev/) |
 
 ## Contributing
 
